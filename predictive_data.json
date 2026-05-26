@@ -1,0 +1,1579 @@
+{
+    "last_updated": "2026-05-26T11:36:20.293164",
+    "district_risks": {
+        "Sg. Ketil di Kg. Bongor (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Sg. Perik di Kg Perik (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Sg. Sedim di Kg. Sedim (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Sg. Ketil di Kg. Padang Pulai (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Sg. Jarak di Kg. Permatang Durian (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Sg. Kob di Kg. Baru (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Sg. Wang Pinang (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Sg. Muda di Kg. Lubuk Pusing (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Sg. Pendang di Pekan Pendang (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Sg. Singkir di Kg. Singkir Genting (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Sg. Gurun Diversion di Titi Teras (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Sg. Nawa di Kg. Pokok Sena Lama (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Sg. Bata di Kg. Bata": {
+            "level": 0,
+            "reasons": []
+        },
+        "Sg. Sari di Kilang Gula Padang Terap": {
+            "level": 0,
+            "reasons": []
+        },
+        "Sg. Naka di Naka": {
+            "level": 0,
+            "reasons": []
+        },
+        "Sg. Padang Terap di Kuala Nerang (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Sg. Kedah di Jambatan Lebuhraya": {
+            "level": 0,
+            "reasons": []
+        },
+        "Sg. Pendang di Pondok Chegar": {
+            "level": 0,
+            "reasons": []
+        },
+        "Sg. Ketil di Kuala Pegang": {
+            "level": 0,
+            "reasons": []
+        },
+        "Sg. Muda di Jambatan Syed Omar": {
+            "level": 0,
+            "reasons": []
+        },
+        "Sg. Gurun di Kg. Perupok": {
+            "level": 0,
+            "reasons": []
+        },
+        "Sg. Serdang di Kg. Majidee Tengah": {
+            "level": 0,
+            "reasons": []
+        },
+        "Sg. Pedu di Jambatan Bukit Buloh (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Sg. Chepir di Ulu Jerai Namek (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Sg. Chapar di Sek. Keb. Sri Ampang (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Sg. Titi Kerbau di Kubur Panjang (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Sg. Ketil Hulu di Tanjung Pari (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Sek.Men.Keb. Bakai (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Ladang Henrietta (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Ulu Legong (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Kg. Mawar (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Kg. Paya Mat Inson (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Felda Sg. Tiang (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Hulu Empangan Saga (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Kg. Kontan (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "SO Ewa (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Kg. Iboi Kupang (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Sek.Keb. Sg. Tengas (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Masjid Intan Safinaz Lanai (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Sek.Keb. Sg. Kechil Hilir (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Junjong (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Kulim Hi-Tech (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Sek. Keb. Felda Bukit Tangga (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "UUM Sintok (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Felda Teloi Kanan (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Kg. Baru (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Kg. Sedim (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Kg. Padang Pulai (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Kg. Rambong (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Sek.Keb. Permatang Kerat Telunjuk (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Ladang Selama (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Wang Tepus (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Sek. Keb. Lamdin (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Sek. Keb. Kampung Bukit (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Gunung Raya (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Padang Matsirat (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Kg. Padang Pasir (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Kepala Batas (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Kilang Gula Pdg Terap (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Jambatan Syed Omar (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Kg. Permatang Durian (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Kg Dusun (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "JPS Kulim (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Kg. Air Merah (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Ladang Sg. Ular (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Kompleks Empangan Muda (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Titi Nami (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Kg. Lubuk Pusing (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Titi Pekan Sik (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Sek. Keb. Sg. Menghulu (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Ladang Dublin (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Pekan Pendang (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Chandek Kura (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Bukit Kemboja (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Merbau Pulas (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "HAE Temonyong (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Sek. Keb. Penghulu Ahmad (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Kg. Singkir Genting (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Kg. Pokok Sena Lama (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Rumah Pam Bandar Baharu (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Empangan Padang Saga (RHN)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Ldg. Sungai Raya di Kedah (RHN)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Bukit Kayu Hitam": {
+            "level": 0,
+            "reasons": []
+        },
+        "Kg. Bata": {
+            "level": 0,
+            "reasons": []
+        },
+        "Stn. Keretapi Tunjang di Kedah (RHN)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Empangan Ahning": {
+            "level": 0,
+            "reasons": []
+        },
+        "Empangan Ah Ning (RHN)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Kg. Kubu": {
+            "level": 0,
+            "reasons": []
+        },
+        "Pdg. Sanai": {
+            "level": 0,
+            "reasons": []
+        },
+        "Tunnel Outfall": {
+            "level": 0,
+            "reasons": []
+        },
+        "Empangan Pedu": {
+            "level": 0,
+            "reasons": []
+        },
+        "Naka": {
+            "level": 0,
+            "reasons": []
+        },
+        "Kuala Nerang (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Jabi": {
+            "level": 0,
+            "reasons": []
+        },
+        "Pondok Chegar": {
+            "level": 0,
+            "reasons": []
+        },
+        "Kuala Teliang": {
+            "level": 0,
+            "reasons": []
+        },
+        "Empangan Muda": {
+            "level": 0,
+            "reasons": []
+        },
+        "SK Gulau": {
+            "level": 0,
+            "reasons": []
+        },
+        "Empangan Beris (RHN)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Kuala Pegang": {
+            "level": 0,
+            "reasons": []
+        },
+        "Hutan Lipur Rekreasi Sg. Sedim (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Jambatan Syed Omar": {
+            "level": 0,
+            "reasons": []
+        },
+        "Workshop Sg. Petani (RHN)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Ibu Bekalan Tupah di Kedah (RHN)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Semeling di Kedah (RHN)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Sg. Gurun Upper": {
+            "level": 0,
+            "reasons": []
+        },
+        "Kedah Peak di Kedah (RHN)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Ldg. Bagan Sena di Kedah (RHN)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Pekan Serdang": {
+            "level": 0,
+            "reasons": []
+        },
+        "Kg. Jeragan (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Sek.Keb Malau (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Kg. Padang Panjang (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Kg. Pasir (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Masjid Bukit Kayu Hitam (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Akademi Binaan Malaysia (ABM) (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Durian Burung (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Kg. Pinang (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Kota Putra (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Jambatan Bukit Buloh (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Ladang Sebapin (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Rumah Pam Sg. Raja (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Padang Sanai (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Kg. Sg. Baru (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Hospital Sultanah Bahiyah (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Sek. Men. Keb. Muadzam Shah (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Kubur Panjang (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Sek.Keb. Gulau (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Bendang Man (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Ulu Jerai Namek (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Klinik Desa Kg. Chong (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Sek. Keb. Sri Ampang (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Tanjung Pari (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Sek.Keb. Bandar Baru Sg. Lalang (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Rumah Pam Pinang Tunggal (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Sek.Keb. Sri Gedong (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "Sg. Kerian di Mahang (F2)": {
+            "level": 0,
+            "reasons": []
+        },
+        "26/05/2026 11:15": {
+            "level": 0,
+            "reasons": []
+        },
+        "26/05/2026 10:15": {
+            "level": 0,
+            "reasons": []
+        },
+        "26/05/2026 08:00": {
+            "level": 0,
+            "reasons": []
+        }
+    },
+    "tide_data": [
+        {
+            "date": "2026-05-19",
+            "high_tide_m": 2.89
+        },
+        {
+            "date": "2026-05-20",
+            "high_tide_m": 3.04
+        },
+        {
+            "date": "2026-05-21",
+            "high_tide_m": 3.14
+        },
+        {
+            "date": "2026-05-22",
+            "high_tide_m": 3.19
+        },
+        {
+            "date": "2026-05-23",
+            "high_tide_m": 3.19
+        },
+        {
+            "date": "2026-05-24",
+            "high_tide_m": 3.14
+        },
+        {
+            "date": "2026-05-25",
+            "high_tide_m": 3.04
+        },
+        {
+            "date": "2026-05-26",
+            "high_tide_m": 2.89
+        },
+        {
+            "date": "2026-05-27",
+            "high_tide_m": 2.71
+        },
+        {
+            "date": "2026-05-28",
+            "high_tide_m": 2.49
+        },
+        {
+            "date": "2026-05-29",
+            "high_tide_m": 2.25
+        },
+        {
+            "date": "2026-05-30",
+            "high_tide_m": 2.0
+        },
+        {
+            "date": "2026-05-31",
+            "high_tide_m": 2.25
+        },
+        {
+            "date": "2026-06-01",
+            "high_tide_m": 2.25
+        },
+        {
+            "date": "2026-06-02",
+            "high_tide_m": 2.49
+        }
+    ],
+    "raw_data": {
+        "rain": [
+            {
+                "station": "",
+                "district": "Sek.Men.Keb. Bakai (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "0050391RF",
+                "district": "Ladang Henrietta (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "",
+                "district": "Ulu Legong (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "1900151RF",
+                "district": "Kg. Mawar (F2)",
+                "rainfall_mm": "25/05/2026 19:00:00"
+            },
+            {
+                "station": "0020511RF",
+                "district": "Kg. Paya Mat Inson (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "0020601RF",
+                "district": "Felda Sg. Tiang (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "1900161RF",
+                "district": "Hulu Empangan Saga (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "",
+                "district": "Kg. Kontan (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "1900221RF",
+                "district": "SO Ewa (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "0050511RF",
+                "district": "Kg. Iboi Kupang (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "",
+                "district": "Sek.Keb. Sg. Tengas (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "",
+                "district": "Masjid Intan Safinaz Lanai (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "0090441RF",
+                "district": "Sek.Keb. Sg. Kechil Hilir (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "",
+                "district": "Junjong (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "",
+                "district": "Kulim Hi-Tech (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "",
+                "district": "Sek. Keb. Felda Bukit Tangga (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "0020401RF",
+                "district": "UUM Sintok (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "",
+                "district": "Felda Teloi Kanan (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "0050351RF",
+                "district": "Kg. Baru (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "0050321RF",
+                "district": "Kg. Sedim (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "0050551RF",
+                "district": "Kg. Padang Pulai (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "",
+                "district": "Kg. Rambong (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "0090431RF",
+                "district": "Sek.Keb. Permatang Kerat Telunjuk (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "0090361RF",
+                "district": "Ladang Selama (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "",
+                "district": "Wang Tepus (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "0020521RF",
+                "district": "Sek. Keb. Lamdin (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "",
+                "district": "Sek. Keb. Kampung Bukit (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "0050331RF",
+                "district": "Gunung Raya (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "",
+                "district": "Padang Matsirat (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "0020541RF",
+                "district": "Kg. Padang Pasir (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "0020531RF",
+                "district": "Kepala Batas (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "0020491RF",
+                "district": "Kilang Gula Pdg Terap (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "0020411RF",
+                "district": "Jambatan Syed Omar (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "0090401RF",
+                "district": "Kg. Permatang Durian (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "",
+                "district": "Kg. Baru (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "0090221RF",
+                "district": "Kg Dusun (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "0060161RF",
+                "district": "JPS Kulim (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "",
+                "district": "Kg. Air Merah (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "0060321RF",
+                "district": "Ladang Sg. Ular (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "",
+                "district": "Kompleks Empangan Muda (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "0050541RF",
+                "district": "Titi Nami (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "0050801RF",
+                "district": "Kg. Lubuk Pusing (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "",
+                "district": "Titi Pekan Sik (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "",
+                "district": "Sek. Keb. Sg. Menghulu (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "",
+                "district": "Ladang Dublin (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "0020441RF",
+                "district": "Pekan Pendang (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "0020451RF",
+                "district": "Chandek Kura (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "0050481RF",
+                "district": "Bukit Kemboja (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "0050451RF",
+                "district": "Merbau Pulas (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "1900231RF",
+                "district": "HAE Temonyong (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "",
+                "district": "Sek. Keb. Penghulu Ahmad (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "0040071RF",
+                "district": "Kg. Singkir Genting (F2)",
+                "rainfall_mm": "25/05/2026 15:00:00"
+            },
+            {
+                "station": "",
+                "district": "Kg. Pokok Sena Lama (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "",
+                "district": "Rumah Pam Bandar Baharu (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "1900171RF",
+                "district": "Empangan Padang Saga (RHN)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "6398131",
+                "district": "Ldg. Sungai Raya di Kedah (RHN)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "6504180",
+                "district": "Bukit Kayu Hitam",
+                "rainfall_mm": "26/05/2026 09:00:00"
+            },
+            {
+                "station": "6204180",
+                "district": "Kg. Bata",
+                "rainfall_mm": "26/05/2026 09:00:00"
+            },
+            {
+                "station": "6203022",
+                "district": "Stn. Keretapi Tunjang di Kedah (RHN)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "6307180",
+                "district": "Empangan Ahning",
+                "rainfall_mm": "26/05/2026 08:00:00"
+            },
+            {
+                "station": "0020691RF",
+                "district": "Empangan Ah Ning (RHN)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "6205181",
+                "district": "Kg. Kubu",
+                "rainfall_mm": "26/05/2026 09:00:00"
+            },
+            {
+                "station": "6306180",
+                "district": "Pdg. Sanai",
+                "rainfall_mm": "26/05/2026 09:00:00"
+            },
+            {
+                "station": "MADA0063",
+                "district": "Tunnel Outfall",
+                "rainfall_mm": "26/05/2026 08:15:00"
+            },
+            {
+                "station": "6207180",
+                "district": "Empangan Pedu",
+                "rainfall_mm": "25/05/2026 12:00:00"
+            },
+            {
+                "station": "6106180",
+                "district": "Naka",
+                "rainfall_mm": "26/05/2026 09:00:00"
+            },
+            {
+                "station": "6205180",
+                "district": "Kuala Nerang (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "6205181",
+                "district": "Jabi",
+                "rainfall_mm": "26/05/2026 08:00:00"
+            },
+            {
+                "station": "5905181",
+                "district": "Pondok Chegar",
+                "rainfall_mm": "26/05/2026 09:00:00"
+            },
+            {
+                "station": "MADA0072",
+                "district": "Kuala Teliang",
+                "rainfall_mm": "26/05/2026 09:00:00"
+            },
+            {
+                "station": "6108180",
+                "district": "Empangan Muda",
+                "rainfall_mm": "26/05/2026 08:00:00"
+            },
+            {
+                "station": "6008001",
+                "district": "SK Gulau",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "0050831RF",
+                "district": "Empangan Beris (RHN)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "5608073",
+                "district": "Kuala Pegang",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "5407081",
+                "district": "Hutan Lipur Rekreasi Sg. Sedim (F2)",
+                "rainfall_mm": "26/05/2026 11:00:00"
+            },
+            {
+                "station": "5606076",
+                "district": "Jambatan Syed Omar",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "5604002",
+                "district": "Workshop Sg. Petani (RHN)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "5704057",
+                "district": "Ibu Bekalan Tupah di Kedah (RHN)",
+                "rainfall_mm": "26/05/2026 05:45:00"
+            },
+            {
+                "station": "5704058",
+                "district": "Semeling di Kedah (RHN)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "MADA0083",
+                "district": "Sg. Gurun Upper",
+                "rainfall_mm": "26/05/2026 09:00:00"
+            },
+            {
+                "station": "5704055",
+                "district": "Kedah Peak di Kedah (RHN)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "5406081",
+                "district": "Ldg. Bagan Sena di Kedah (RHN)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "5206105",
+                "district": "Pekan Serdang",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "0020391RF",
+                "district": "Kg. Jeragan (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "0020381RF",
+                "district": "Sek.Keb Malau (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "",
+                "district": "Kg. Padang Panjang (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "",
+                "district": "Kg. Pasir (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "",
+                "district": "Masjid Bukit Kayu Hitam (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "0020461RF",
+                "district": "Akademi Binaan Malaysia (ABM) (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "0020551RF",
+                "district": "Durian Burung (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "",
+                "district": "Kg. Pinang (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "",
+                "district": "Kota Putra (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "",
+                "district": "Jambatan Bukit Buloh (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "",
+                "district": "Ladang Sebapin (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "0020601RF",
+                "district": "Rumah Pam Sg. Raja (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "0020431RF",
+                "district": "Padang Sanai (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "0020651RF",
+                "district": "Kg. Sg. Baru (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "",
+                "district": "Hospital Sultanah Bahiyah (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "",
+                "district": "Sek. Men. Keb. Muadzam Shah (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "0020501RF",
+                "district": "Kubur Panjang (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "0050581RF",
+                "district": "Sek.Keb. Gulau (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "0050441RF",
+                "district": "Bendang Man (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "0050691RF",
+                "district": "Ulu Jerai Namek (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "0050521RF",
+                "district": "Klinik Desa Kg. Chong (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "0050811WL",
+                "district": "Sek. Keb. Sri Ampang (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "0050461RF",
+                "district": "Tanjung Pari (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "",
+                "district": "Sek.Keb. Bandar Baru Sg. Lalang (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "",
+                "district": "Rumah Pam Pinang Tunggal (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "",
+                "district": "Sek.Keb. Sri Gedong (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            },
+            {
+                "station": "0090331RF",
+                "district": "Sg. Kerian di Mahang (F2)",
+                "rainfall_mm": "26/05/2026 11:15:00"
+            }
+        ],
+        "river": [
+            {
+                "station": "",
+                "district": "Sg. Ketil di Kg. Bongor (F2)",
+                "level_m": "26/05/2026 11:15",
+                "status": "59.06"
+            },
+            {
+                "station": "0020481WL",
+                "district": "Sg. Perik di Kg Perik (F2)",
+                "level_m": "26/05/2026 11:15",
+                "status": "11.06"
+            },
+            {
+                "station": "0050321WL",
+                "district": "Sg. Sedim di Kg. Sedim (F2)",
+                "level_m": "26/05/2026 11:15",
+                "status": "33.62"
+            },
+            {
+                "station": "0050551WL",
+                "district": "Sg. Ketil di Kg. Padang Pulai (F2)",
+                "level_m": "26/05/2026 11:15",
+                "status": "11.60"
+            },
+            {
+                "station": "0090401WL",
+                "district": "Sg. Jarak di Kg. Permatang Durian (F2)",
+                "level_m": "26/05/2026 11:15",
+                "status": "4.41"
+            },
+            {
+                "station": "",
+                "district": "Sg. Kob di Kg. Baru (F2)",
+                "level_m": "26/05/2026 11:15",
+                "status": "35.51"
+            },
+            {
+                "station": "0050401WL",
+                "district": "Sg. Wang Pinang (F2)",
+                "level_m": "26/05/2026 11:15",
+                "status": "24.59"
+            },
+            {
+                "station": "0050801WL",
+                "district": "Sg. Muda di Kg. Lubuk Pusing (F2)",
+                "level_m": "26/05/2026 11:15",
+                "status": "37.20"
+            },
+            {
+                "station": "0020441WL",
+                "district": "Sg. Pendang di Pekan Pendang (F2)",
+                "level_m": "26/05/2026 11:15",
+                "status": "1.81"
+            },
+            {
+                "station": "0040071WL",
+                "district": "Sg. Singkir di Kg. Singkir Genting (F2)",
+                "level_m": "25/05/2026 15:00",
+                "status": "6.16"
+            },
+            {
+                "station": "0040081WL",
+                "district": "Sg. Gurun Diversion di Titi Teras (F2)",
+                "level_m": "26/05/2026 11:15",
+                "status": "2.46"
+            },
+            {
+                "station": "",
+                "district": "Sg. Nawa di Kg. Pokok Sena Lama (F2)",
+                "level_m": "26/05/2026 11:15",
+                "status": "9.48"
+            },
+            {
+                "station": "6204480",
+                "district": "Sg. Bata di Kg. Bata",
+                "level_m": "26/05/2026 09:00",
+                "status": "6.96"
+            },
+            {
+                "station": "K000007",
+                "district": "Sg. Sari di Kilang Gula Padang Terap",
+                "level_m": "20/04/2026 03:15",
+                "status": "24.90"
+            },
+            {
+                "station": "6106480",
+                "district": "Sg. Naka di Naka",
+                "level_m": "26/05/2026 09:00",
+                "status": "27.38"
+            },
+            {
+                "station": "6205480",
+                "district": "Sg. Padang Terap di Kuala Nerang (F2)",
+                "level_m": "26/05/2026 11:15",
+                "status": "12.59"
+            },
+            {
+                "station": "MADA0120",
+                "district": "Sg. Kedah di Jambatan Lebuhraya",
+                "level_m": "26/05/2026 09:00",
+                "status": "1.37"
+            },
+            {
+                "station": "5905480",
+                "district": "Sg. Pendang di Pondok Chegar",
+                "level_m": "26/05/2026 09:00",
+                "status": "2.47"
+            },
+            {
+                "station": "5608418",
+                "district": "Sg. Ketil di Kuala Pegang",
+                "level_m": "26/05/2026 11:15",
+                "status": "34.00"
+            },
+            {
+                "station": "5606410",
+                "district": "Sg. Muda di Jambatan Syed Omar",
+                "level_m": "26/05/2026 11:15",
+                "status": "7.30"
+            },
+            {
+                "station": "MADA0134",
+                "district": "Sg. Gurun di Kg. Perupok",
+                "level_m": "26/05/2026 09:00",
+                "status": "2.46"
+            },
+            {
+                "station": "5206405",
+                "district": "Sg. Serdang di Kg. Majidee Tengah",
+                "level_m": "26/05/2026 11:15",
+                "status": "-9999.00"
+            },
+            {
+                "station": "",
+                "district": "Sg. Pedu di Jambatan Bukit Buloh (F2)",
+                "level_m": "26/05/2026 11:15",
+                "status": "17.42"
+            },
+            {
+                "station": "",
+                "district": "Sg. Chepir di Ulu Jerai Namek (F2)",
+                "level_m": "26/05/2026 11:15",
+                "status": "42.37"
+            },
+            {
+                "station": "0050811WL",
+                "district": "Sg. Chapar di Sek. Keb. Sri Ampang (F2)",
+                "level_m": "26/05/2026 11:15",
+                "status": "69.86"
+            },
+            {
+                "station": "0020501WL",
+                "district": "Sg. Titi Kerbau di Kubur Panjang (F2)",
+                "level_m": "26/05/2026 11:15",
+                "status": "1.92"
+            },
+            {
+                "station": "0050461WL",
+                "district": "Sg. Ketil Hulu di Tanjung Pari (F2)",
+                "level_m": "26/05/2026 11:15",
+                "status": "121.63"
+            }
+        ],
+        "warnings": [
+            {
+                "state": "26/05/2026 11:00",
+                "district": "Benawa\nMiri, SARAWAK",
+                "station": "Amaran",
+                "level": "7.97"
+            },
+            {
+                "state": "26/05/2026 11:00",
+                "district": "Nanga Insungai\nLimbang, SARAWAK",
+                "station": "Waspada",
+                "level": "8.94"
+            },
+            {
+                "state": "26/05/2026 11:00",
+                "district": "Sg. Muda di Kg. Lubuk Pusing (F2)\nSik, KEDAH",
+                "station": "Waspada",
+                "level": "37.2"
+            },
+            {
+                "state": "26/05/2026 10:45",
+                "district": "Tg. Tualang\nKinta, PERAK",
+                "station": "Waspada",
+                "level": "11.92"
+            }
+        ],
+        "sirens": [
+            {
+                "station": "KKMD0010",
+                "district": "26/05/2026 11:15",
+                "status": ""
+            },
+            {
+                "station": "KLKW0012",
+                "district": "26/05/2026 10:15",
+                "status": ""
+            },
+            {
+                "station": "KBLG0008",
+                "district": "26/05/2026 08:00",
+                "status": ""
+            },
+            {
+                "station": "KLKW0018S",
+                "district": "26/05/2026 08:00",
+                "status": ""
+            },
+            {
+                "station": "KKBP0004S",
+                "district": "26/05/2026 08:00",
+                "status": ""
+            },
+            {
+                "station": "KSIK0008",
+                "district": "26/05/2026 08:00",
+                "status": ""
+            },
+            {
+                "station": "KSIK0009",
+                "district": "26/05/2026 08:00",
+                "status": ""
+            },
+            {
+                "station": "KBLG0007",
+                "district": "26/05/2026 08:00",
+                "status": ""
+            },
+            {
+                "station": "KKST0004",
+                "district": "26/05/2026 08:00",
+                "status": ""
+            },
+            {
+                "station": "KKBP0008S",
+                "district": "26/05/2026 08:00",
+                "status": ""
+            },
+            {
+                "station": "KKBP0011S",
+                "district": "26/05/2026 08:00",
+                "status": ""
+            },
+            {
+                "station": "KLKW0006",
+                "district": "26/05/2026 08:00",
+                "status": ""
+            },
+            {
+                "station": "KKLM0006",
+                "district": "26/05/2026 08:00",
+                "status": ""
+            },
+            {
+                "station": "KKLM0016S",
+                "district": "26/05/2026 08:00",
+                "status": ""
+            },
+            {
+                "station": "KKLM0017S",
+                "district": "26/05/2026 08:00",
+                "status": ""
+            },
+            {
+                "station": "KKMD0009",
+                "district": "26/05/2026 08:00",
+                "status": ""
+            },
+            {
+                "station": "KKMD0006",
+                "district": "26/05/2026 08:00",
+                "status": ""
+            },
+            {
+                "station": "KPDG0003S",
+                "district": "26/05/2026 08:00",
+                "status": ""
+            },
+            {
+                "station": "KPTP0002S",
+                "district": "26/05/2026 08:00",
+                "status": ""
+            },
+            {
+                "station": "KKMD0007S",
+                "district": "26/05/2026 08:00",
+                "status": ""
+            },
+            {
+                "station": "KYAN0003",
+                "district": "26/05/2026 08:00",
+                "status": ""
+            },
+            {
+                "station": "KPTP0003S",
+                "district": "26/05/2026 08:00",
+                "status": ""
+            }
+        ],
+        "met_forecast": [
+            {
+                "location": {
+                    "location_id": "St002",
+                    "location_name": "Kedah"
+                },
+                "date": "2026-06-01",
+                "morning_forecast": "Ribut petir di beberapa tempat",
+                "afternoon_forecast": "Ribut petir di beberapa tempat di kawasan pedalaman",
+                "night_forecast": "Hujan di beberapa tempat di kawasan pedalaman",
+                "summary_forecast": "Ribut petir di beberapa tempat",
+                "summary_when": "Pagi dan Petang",
+                "min_temp": 24,
+                "max_temp": 31
+            },
+            {
+                "location": {
+                    "location_id": "St002",
+                    "location_name": "Kedah"
+                },
+                "date": "2026-05-31",
+                "morning_forecast": "Ribut petir di beberapa tempat",
+                "afternoon_forecast": "Ribut petir di beberapa tempat di kawasan pedalaman",
+                "night_forecast": "Hujan di beberapa tempat di kawasan pedalaman",
+                "summary_forecast": "Ribut petir di beberapa tempat",
+                "summary_when": "Pagi dan Petang",
+                "min_temp": 24,
+                "max_temp": 31
+            },
+            {
+                "location": {
+                    "location_id": "St002",
+                    "location_name": "Kedah"
+                },
+                "date": "2026-05-30",
+                "morning_forecast": "Ribut petir di beberapa tempat",
+                "afternoon_forecast": "Ribut petir di beberapa tempat di kawasan pedalaman",
+                "night_forecast": "Hujan di beberapa tempat di kawasan pedalaman",
+                "summary_forecast": "Ribut petir di beberapa tempat",
+                "summary_when": "Pagi dan Petang",
+                "min_temp": 24,
+                "max_temp": 31
+            },
+            {
+                "location": {
+                    "location_id": "St002",
+                    "location_name": "Kedah"
+                },
+                "date": "2026-05-29",
+                "morning_forecast": "Ribut petir di beberapa tempat",
+                "afternoon_forecast": "Ribut petir di kebanyakan tempat di kawasan pedalaman",
+                "night_forecast": "Hujan di beberapa tempat di kawasan pedalaman",
+                "summary_forecast": "Ribut petir di kebanyakan tempat",
+                "summary_when": "Pagi dan Petang",
+                "min_temp": 24,
+                "max_temp": 31
+            },
+            {
+                "location": {
+                    "location_id": "St002",
+                    "location_name": "Kedah"
+                },
+                "date": "2026-05-28",
+                "morning_forecast": "Ribut petir di beberapa tempat",
+                "afternoon_forecast": "Ribut petir di kebanyakan tempat di kawasan pedalaman",
+                "night_forecast": "Hujan di beberapa tempat di kawasan pedalaman",
+                "summary_forecast": "Ribut petir di kebanyakan tempat",
+                "summary_when": "Pagi dan Petang",
+                "min_temp": 24,
+                "max_temp": 31
+            },
+            {
+                "location": {
+                    "location_id": "St002",
+                    "location_name": "Kedah"
+                },
+                "date": "2026-05-27",
+                "morning_forecast": "Ribut petir di beberapa tempat",
+                "afternoon_forecast": "Ribut petir di beberapa tempat",
+                "night_forecast": "Hujan di beberapa tempat di kawasan pedalaman",
+                "summary_forecast": "Ribut petir di beberapa tempat",
+                "summary_when": "Pagi dan Petang",
+                "min_temp": 24,
+                "max_temp": 31
+            },
+            {
+                "location": {
+                    "location_id": "St002",
+                    "location_name": "Kedah"
+                },
+                "date": "2026-05-26",
+                "morning_forecast": "Ribut petir di beberapa tempat",
+                "afternoon_forecast": "Ribut petir di kebanyakan tempat di kawasan pedalaman",
+                "night_forecast": "Hujan di beberapa tempat di kawasan pedalaman",
+                "summary_forecast": "Ribut petir di kebanyakan tempat",
+                "summary_when": "Pagi dan Petang",
+                "min_temp": 24,
+                "max_temp": 31
+            }
+        ]
+    }
+}
